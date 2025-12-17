@@ -1,0 +1,208 @@
+# Arquivo: .gitignore
+# Padrões de arquivos a IGNORAR no Git
+
+# ============================================
+# CREDENCIAIS E SEGURANÇA
+# ============================================
+
+# Variáveis de ambiente
+.env
+.env.local
+.env.*.local
+
+# AWS Credentials
+~/.aws/credentials
+~/.aws/config
+aws_credentials.json
+
+# SSH Keys
+*.pem
+*.pub
+*.key
+.ssh/
+
+# Secrets
+secrets/
+*.secret
+*.private
+*.encrypted
+
+# ============================================
+# TERRAFORM
+# ============================================
+
+# Terraform files
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.tfvars
+.tfvars.json
+*.tfvars
+*.tfvars.json
+
+# Terraform cloud
+.terraform.cloud
+
+# ============================================
+# DEPENDÊNCIAS E CACHE
+# ============================================
+
+# Node.js
+node_modules/
+npm-debug.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+pnpm-lock.yaml
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv
+
+# Docker
+.docker/
+docker-compose.override.yml
+
+# ============================================
+# IDE E EDITOR
+# ============================================
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# WebStorm
+.idea/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+.vim/
+
+# MacOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+.DS_Store
+
+# ============================================
+# LOGS E TEMPORÁRIOS
+# ============================================
+
+# Logs
+logs/
+*.log
+*.logs
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+
+# Coverage
+coverage/
+.coverage
+.nyc_output/
+
+# Build
+dist/
+build/
+out/
+
+# ============================================
+# DATABASE
+# ============================================
+
+# Database dumps
+*.sql.gz
+*.sql.bak
+backup/
+dump.sql
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# ============================================
+# OS ESPECÍFICOS
+# ============================================
+
+# Linux
+.nfs*
+
+# Windows
+*.exe
+*.msi
+*.zip
+
+# ============================================
+# CUSTOM PARA ESTE PROJETO
+# ============================================
+
+# RDS Backups (armazenar apenas em S3)
+backups/
+*.rds
+
+# Test reports
+test-results/
+htmlcov/
+
+# Local development database
+pharmacy_local.db
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# IDE local config
+.vscode/settings.json
+.idea/workspace.xml
+
+# Deployment artifacts
+dist/
+build/
+
+# Cache
+.cache/
+.next/
+.nuxt/
+dist/
+
+# Build files
+*.map
+*.min.js
+*.min.css
+
+# ============================================
+# EXCEÇÕES (forçar inclusão com !)
+# ============================================
+
+# Incluir arquivo de exemplo mesmo ignorando .env
+!.env.example
+
+# Incluir terraform plan como exemplo
+!terraform.tfplan.example
