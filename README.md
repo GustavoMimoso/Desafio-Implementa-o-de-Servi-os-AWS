@@ -3,7 +3,7 @@
 > Implementação de infraestrutura cloud escalável para e-commerce de farmácia fictícia usando serviços AWS
 
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
-[![Status](https://img.shields.io/badge/status-Em%20Desenvolvimento-blue)](https://github.com)
+[![Status](https://img.shields.io/badge/status-%20finalizado-green)](https://github.com)
 [![AWS](https://img.shields.io/badge/AWS-Cloud-orange?logo=amazon)](https://aws.amazon.com)
 
 ---
